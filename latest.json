@@ -1,7 +1,7 @@
 {
-  "versionCode": 102,
-  "versionName": "0.16.15",
-  "apkUrl": "https://raw.githubusercontent.com/livenewme/Localwave-Signed/release-feed/releases/v0.16.15/LocalWave-v0.16.15-release-signed.apk",
-  "sha256": "3e9915e98e96e0b7df5bbb552777cbba36489b300f8567ef285044227e5183b6",
-  "releaseNotes": "Cover art now decodes at display size, compresses to a lossy JPEG and caches on disk. Rows fall back to the MediaStore album thumbnail when a file has no embedded picture; liked songs and the full player keep a larger 768 px rendition."
+  "versionCode": 104,
+  "versionName": "0.17.0",
+  "apkUrl": "https://raw.githubusercontent.com/livenewme/Localwave-Signed/release-feed/releases/v0.17.0/LocalWave-v0.17.0-release-signed.apk",
+  "sha256": "e8b7bed329b68b91676eb0b14df912cd2eafd4c927f84e7168832a3affa664f1",
+  "releaseNotes": "One cover per album: the phone now caches a single 320 px album thumbnail for ordinary rows and a 768 px cover for liked songs and the full player, instead of extracting a cover for every track. PC artwork and custom covers are untouched."
 }
