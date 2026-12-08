@@ -1,7 +1,7 @@
 {
-  "versionCode": 101,
-  "versionName": "0.16.14",
-  "apkUrl": "https://raw.githubusercontent.com/livenewme/Localwave-Signed/release-feed/releases/v0.16.14/LocalWave-v0.16.14-release-signed.apk",
-  "sha256": "d9302b10af46d7dbd23b275a56d177af18721d29f00b918ca70aad9ab0538f0a",
-  "releaseNotes": "Android Auto reliability: album/artist IDs with Base64 padding, paging past 100 items, background artwork and library loading, current-track reads without queue copies, guarded sync, structured voice search, and media-template fallback."
+  "versionCode": 102,
+  "versionName": "0.16.15",
+  "apkUrl": "https://raw.githubusercontent.com/livenewme/Localwave-Signed/release-feed/releases/v0.16.15/LocalWave-v0.16.15-release-signed.apk",
+  "sha256": "3e9915e98e96e0b7df5bbb552777cbba36489b300f8567ef285044227e5183b6",
+  "releaseNotes": "Cover art now decodes at display size, compresses to a lossy JPEG and caches on disk. Rows fall back to the MediaStore album thumbnail when a file has no embedded picture; liked songs and the full player keep a larger 768 px rendition."
 }
