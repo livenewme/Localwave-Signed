@@ -1,7 +1,7 @@
 {
-  "versionCode": 105,
-  "versionName": "0.18.0",
-  "apkUrl": "https://raw.githubusercontent.com/livenewme/Localwave-Signed/release-feed/releases/v0.18.0/LocalWave-v0.18.0-release-signed.apk",
-  "sha256": "e3bd4b9e403103eeebf57ba0b70b0dcb0c80a8de2ede603b8a3229056f86b116",
-  "releaseNotes": "Fresh mobile look plus a playback-freeze fix. New rounded cards, icon pills and tabs, an elevated mini player with progress, a redesigned Now Playing screen, and consistent themed icons/cards. Fixed the UI freeze during shuffle playback where the main thread deadlocked with a listening-history write while music kept playing; also hardened remote-session, Roku/DLNA, hub-report and session-checkpoint paths."
+  "versionCode": 106,
+  "versionName": "0.18.1",
+  "apkUrl": "https://raw.githubusercontent.com/livenewme/Localwave-Signed/release-feed/releases/v0.18.1/LocalWave-v0.18.1-release-signed.apk",
+  "sha256": "a5a25dbe1857ae8f99a81d055718cb478edf60fc947cf1b617bd1b12d2c9b887",
+  "releaseNotes": "Faster cover art loading: covers are cached on disk per album so every track in an album reuses one extraction across restarts; rows and the mini player use the 320 px thumbnail while Now Playing loads the sharper 768 px cover only when opened, previewing the cached thumbnail immediately. Playback and notification artwork now resolves hub cover URLs correctly, shares one cached cover per album, and prefetches the right next cover. Also fixed an invalidation race that could commit stale art after a metadata edit."
 }
