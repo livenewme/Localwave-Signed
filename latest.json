@@ -1,7 +1,7 @@
 {
-  "versionCode": 104,
-  "versionName": "0.17.0",
-  "apkUrl": "https://raw.githubusercontent.com/livenewme/Localwave-Signed/release-feed/releases/v0.17.0/LocalWave-v0.17.0-release-signed.apk",
-  "sha256": "e8b7bed329b68b91676eb0b14df912cd2eafd4c927f84e7168832a3affa664f1",
-  "releaseNotes": "One cover per album: the phone now caches a single 320 px album thumbnail for ordinary rows and a 768 px cover for liked songs and the full player, instead of extracting a cover for every track. PC artwork and custom covers are untouched."
+  "versionCode": 105,
+  "versionName": "0.18.0",
+  "apkUrl": "https://raw.githubusercontent.com/livenewme/Localwave-Signed/release-feed/releases/v0.18.0/LocalWave-v0.18.0-release-signed.apk",
+  "sha256": "e3bd4b9e403103eeebf57ba0b70b0dcb0c80a8de2ede603b8a3229056f86b116",
+  "releaseNotes": "Fresh mobile look plus a playback-freeze fix. New rounded cards, icon pills and tabs, an elevated mini player with progress, a redesigned Now Playing screen, and consistent themed icons/cards. Fixed the UI freeze during shuffle playback where the main thread deadlocked with a listening-history write while music kept playing; also hardened remote-session, Roku/DLNA, hub-report and session-checkpoint paths."
 }
